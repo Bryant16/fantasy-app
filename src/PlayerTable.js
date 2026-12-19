@@ -95,7 +95,6 @@ const PlayerTable = () => {
         id: playerId
       };
     });
-    console.log(playersWithStatus, 'playersWithStatus');
     setPlayers(playersWithStatus);
     setFilteredPlayers(playersWithStatus);
   }, []);
